@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MJV — Services</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">MJV</div>
+      <nav class="nav">
+        <a href="#">About Us</a>
+        <a href="#">Services</a>
+        <a href="#">Our Team</a>
+        <a href="#">Projects</a>
+        <a href="#">Blog</a>
+      </nav>
+      <button class="contact-btn">Contact Us</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <button class="consult-btn">Get a Free Consultation!</button>
+  </section>
+
+  <!-- Services grid -->
+  <main class="container services-grid">
+
+    <div class="card">
+      <div class="icon">💡</div>
+      <h3>Generative AI Solutions</h3>
+      <p>Lorem ipsum dolor sit amet consectetur. Cras leo ornare eget augue. Lacus eget enim cras.</p>
+      <a href="#">Get Started →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Software Development</h3>
+      <p>Lorem ipsum dolor sit amet consectetur. Cras leo ornare eget augue. Lacus eget enim cras.</p>
+      <a href="#">Get Started →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🎨</div>
+      <h3>UX/UI Design</h3>
+      <p>Lorem ipsum dolor sit amet consectetur. Cras leo ornare eget augue. Lacus eget enim cras.</p>
+      <a href="#">Get Started →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📦</div>
+      <h3>Product Strategy</h3>
+      <p>Lorem ipsum dolor sit amet consectetur. Cras leo ornare eget augue. Lacus eget enim cras.</p>
+      <a href="#">Get Started →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔍</div>
+      <h3>SEO</h3>
+      <p>Lorem ipsum dolor sit amet consectetur. Cras leo ornare eget augue. Lacus eget enim cras.</p>
+      <a href="#">Get Started →</a>
+    </div>
+
+    <div class="card">
+      <div class="icon">📱</div>
+      <h3>Mobile App Development</h3>
+      <p>Lorem ipsum dolor sit amet consectetur. Cras leo ornare eget augue. Lacus eget enim cras.</p>
+      <a href="#">Get Started →</a>
+    </div>
+
+  </main>
+
+</body>
+</html>
